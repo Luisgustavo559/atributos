@@ -1,0 +1,28 @@
+        
+body {
+    background-color: blue;
+    background-image: "images.jpg";
+    background-repeat: repeat;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 32px;
+}
+
+.content {
+    background-color: antiquewhite;
+}
+
+img {
+    width: 30px;
+    padding: 10px;
+    border: 5px;
+    border-radius: 10px;
+}
+
+a link {
+    color: aqua;
+}
+
+
+a :hover {
+    text-decoration: underline;
+}
